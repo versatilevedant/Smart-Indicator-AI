@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Root backgrounds (NO transition for instant theme switch) ── */
+html {
+  transition: none !important;
+}
+
+html:not(.dark) {
+  background-color: #faf8f6;
+  color-scheme: light;
+}
+
+html.dark {
+  background-color: #0b0f1a;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background-color: inherit;
+  transition: none !important;
+}
+
+/* ── Smooth theme transitions for components (exclude html/body) ── */
+*:not(html):not(body),
+*:not(html):not(body)::before,
+*:not(html):not(body)::after {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* ── Custom Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 59, 48, 0.25);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 59, 48, 0.5);
+}
+
+/* ═══════════════════════════════════
+   GLASS MORPHISM UTILITIES
+   ═══════════════════════════════════ */
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(16px) saturate(1.2);
+    -webkit-backdrop-filter: blur(16px) saturate(1.2);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+  }
+  .glass-light {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(20px) saturate(1.4);
+    -webkit-backdrop-filter: blur(20px) saturate(1.4);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+  }
+  .glass-stats {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #ff512f 0%, #dd2476 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-light {
+    background: linear-gradient(135deg, #ff3b30 0%, #c62828 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .border-gradient {
+    border-image: linear-gradient(135deg, rgba(255,81,47,0.4), rgba(221,36,118,0.4)) 1;
+  }
+}
+
+/* ═══════════════════════════════════
+   ANIMATED GRID PATTERN (Dark only)
+   ═══════════════════════════════════ */
+.grid-bg {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M60 0 L60 60 M0 60 L60 60' fill='none' stroke='rgba(255,255,255,0.025)' stroke-width='0.6'/%3E%3C/svg%3E");
+  background-size: 60px 60px;
+  animation: grid-scroll 25s linear infinite;
+}
+@keyframes grid-scroll {
+  0%   { background-position: 0 0; }
+  100% { background-position: 60px 60px; }
+}
+
+/* ═══════════════════════════════════
+   NOISE OVERLAY
+   ═══════════════════════════════════ */
+.noise-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 1;
+  mix-blend-mode: overlay;
+}
+
+/* ═══════════════════════════════════
+   CARD GLOW & STREAK
+   ═══════════════════════════════════ */
+.card-streak::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -30%;
+  width: 20%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.07),
+    transparent
+  );
+  transform: skewX(-15deg);
+  animation: streak 5s ease-in-out infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+@keyframes streak {
+  0%   { left: -30%; opacity: 0; }
+  40%  { opacity: 0.5; }
+  100% { left: 130%; opacity: 0; }
+}
+
+/* ═══════════════════════════════════
+   CITY SKYLINE SILHOUETTE (CSS only)
+   ═══════════════════════════════════ */
+.skyline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  /* inline SVG skyline – very faint */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath d='M0 120 L0 95 L60 95 L60 70 L80 70 L80 50 L95 50 L95 70 L120 70 L120 40 L135 40 L135 25 L150 25 L150 40 L165 40 L165 70 L200 70 L200 55 L215 55 L215 35 L225 35 L225 55 L240 55 L240 80 L300 80 L300 60 L320 60 L320 30 L335 30 L335 20 L350 20 L350 30 L365 30 L365 60 L400 60 L400 75 L450 75 L450 50 L460 50 L460 25 L470 25 L470 45 L480 45 L480 50 L520 50 L520 85 L580 85 L580 65 L600 65 L600 45 L610 45 L610 20 L620 15 L630 20 L630 45 L640 45 L640 65 L680 65 L680 90 L720 90 L720 60 L740 60 L740 35 L755 35 L755 60 L780 60 L780 45 L800 45 L800 30 L810 30 L810 15 L820 15 L820 30 L830 30 L830 45 L860 45 L860 70 L920 70 L920 50 L940 50 L940 35 L950 35 L950 50 L970 50 L970 80 L1020 80 L1020 60 L1040 60 L1040 40 L1055 40 L1055 25 L1065 25 L1065 40 L1080 40 L1080 60 L1120 60 L1120 85 L1180 85 L1180 55 L1200 55 L1200 40 L1220 40 L1220 55 L1260 55 L1260 75 L1320 75 L1320 50 L1340 50 L1340 30 L1355 30 L1355 50 L1380 50 L1380 80 L1440 80 L1440 120 Z' fill='rgba(255,255,255,0.04)'/%3E%3C/svg%3E");
+  background-size: cover;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+.dark .skyline {
+  opacity: 1;
+}
+.skyline {
+  opacity: 0;
+}
+
+/* ═══════════════════════════════════
+   ANIMATED NUMBER COUNTER
+   ═══════════════════════════════════ */
+@property --num {
+  syntax: '<integer>';
+  initial-value: 0;
+  inherits: false;
+}
+
+/* ═══════════════════════════════════
+   3D TILT PERSPECTIVE CONTAINER
+   ═══════════════════════════════════ */
+.perspective-container {
+  perspective: 1000px;
+}
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform 0.25s ease;
+}
+.tilt-card:hover {
+  transform: rotateY(3deg) rotateX(-2deg) translateZ(8px);
+}

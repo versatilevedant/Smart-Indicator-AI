@@ -1,0 +1,11 @@
+{
+  "name": "smart-indicator",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "install:all": "cd client && npm install && cd ../server && npm install",
+    "dev": "npm run dev:server & npm run dev:client"
+  }
+}

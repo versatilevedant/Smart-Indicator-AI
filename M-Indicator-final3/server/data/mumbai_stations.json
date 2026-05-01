@@ -1,0 +1,1618 @@
+﻿[
+    {
+        "station":  "Churchgate",
+        "code":  "ccg",
+        "line":  "Western",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Marine Lines",
+        "code":  "mel",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Charni Road",
+        "code":  "cyr",
+        "line":  "Western",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Grant Road",
+        "code":  "gtr",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Mumbai Central",
+        "code":  "mmct",
+        "line":  "Western",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "9"
+    },
+    {
+        "station":  "Mahalakshmi",
+        "code":  "mx",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Lower Parel",
+        "code":  "pl",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Prabhadevi",
+        "code":  "pbhd",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Dadar",
+        "code":  "d",
+        "line":  "Western",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "15"
+    },
+    {
+        "station":  "Matunga Road",
+        "code":  "mru",
+        "line":  "Western",
+        "timeMins":  2,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Mahim Jn",
+        "code":  "mm",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Bandra",
+        "code":  "b",
+        "line":  "Western",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Khar Road",
+        "code":  "khar",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Santacruz",
+        "code":  "stc",
+        "line":  "Western",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Vile Parle",
+        "code":  "vlp",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Andheri",
+        "code":  "a",
+        "line":  "Western",
+        "timeMins":  5,
+        "distKm":  2,
+        "platforms":  "9"
+    },
+    {
+        "station":  "Jogeshwari",
+        "code":  "jos",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Ram Mandir",
+        "code":  "rmar",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Goregaon",
+        "code":  "gmn",
+        "line":  "Western",
+        "timeMins":  2,
+        "distKm":  3,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Malad",
+        "code":  "mdd",
+        "line":  "Western",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kandivali",
+        "code":  "kle",
+        "line":  "Western",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Borivali",
+        "code":  "bo",
+        "line":  "Western",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "10"
+    },
+    {
+        "station":  "Dahisar",
+        "code":  "dic",
+        "line":  "Western",
+        "timeMins":  5,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Mira Road",
+        "code":  "mira",
+        "line":  "Western",
+        "timeMins":  5,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Bhayander",
+        "code":  "by",
+        "line":  "Western",
+        "timeMins":  5,
+        "distKm":  3,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Naigaon",
+        "code":  "nig",
+        "line":  "Western",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Vasai Road",
+        "code":  "bsr",
+        "line":  "Western",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Nalla Sopara",
+        "code":  "nsp",
+        "line":  "Western",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Virar",
+        "code":  "vr",
+        "line":  "Western",
+        "timeMins":  6,
+        "distKm":  4,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Vaitarna",
+        "code":  "vtn",
+        "line":  "Western",
+        "timeMins":  9,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Saphale",
+        "code":  "sah",
+        "line":  "Western",
+        "timeMins":  8,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Kelve Road",
+        "code":  "klv",
+        "line":  "Western",
+        "timeMins":  8,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Palghar",
+        "code":  "plg",
+        "line":  "Western",
+        "timeMins":  15,
+        "distKm":  8,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Umroli Road",
+        "code":  "uoi",
+        "line":  "Western",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Boisar",
+        "code":  "bor",
+        "line":  "Western",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Vangaon",
+        "code":  "vgn",
+        "line":  "Western",
+        "timeMins":  9,
+        "distKm":  9,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Dahanu Road",
+        "code":  "drd",
+        "line":  "Western",
+        "timeMins":  13,
+        "distKm":  12,
+        "platforms":  "5"
+    },
+    {
+        "station":  "CSMT",
+        "code":  "csmt",
+        "line":  "Central 1",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Masjid",
+        "code":  "msd",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Sandhurst Road",
+        "code":  "snrd",
+        "line":  "Central 1",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Byculla",
+        "code":  "by",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Chinchpokli",
+        "code":  "chg",
+        "line":  "Central 1",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Currey Road",
+        "code":  "crd",
+        "line":  "Central 1",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Parel",
+        "code":  "pr",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Dadar",
+        "code":  "d",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "15"
+    },
+    {
+        "station":  "Matunga",
+        "code":  "mtn",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Sion",
+        "code":  "sin",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kurla",
+        "code":  "c",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  1,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Vidhyavihar",
+        "code":  "vvh",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Ghatkopar",
+        "code":  "g",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Vikhroli",
+        "code":  "vk",
+        "line":  "Central 1",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kanjur Marg",
+        "code":  "kjmg",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Bhandup",
+        "code":  "bnd",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Nahur",
+        "code":  "nhu",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Mulund",
+        "code":  "mlnd",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Thane",
+        "code":  "tna",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "10"
+    },
+    {
+        "station":  "Kalva",
+        "code":  "klva",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Mumbra",
+        "code":  "mbq",
+        "line":  "Central 1",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Diva Jn",
+        "code":  "diva",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  3,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Kopar",
+        "code":  "kopr",
+        "line":  "Central 1",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Dombivli",
+        "code":  "di",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "5"
+    },
+    {
+        "station":  "Thakurli",
+        "code":  "thk",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Kalyan",
+        "code":  "kyn",
+        "line":  "Central 1",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Vithalwadi",
+        "code":  "vldi",
+        "line":  "Central 1",
+        "timeMins":  5,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Ulhas Nagar",
+        "code":  "ulnr",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Ambernath",
+        "code":  "abh",
+        "line":  "Central 1",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Badalpur",
+        "code":  "bud",
+        "line":  "Central 1",
+        "timeMins":  8,
+        "distKm":  7,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Vangani",
+        "code":  "vgi",
+        "line":  "Central 1",
+        "timeMins":  9,
+        "distKm":  11,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Shelu",
+        "code":  "shlu",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Neral",
+        "code":  "nrl",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Bhivpuri Road",
+        "code":  "bvs",
+        "line":  "Central 1",
+        "timeMins":  7,
+        "distKm":  7,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Karjat",
+        "code":  "kjt",
+        "line":  "Central 1",
+        "timeMins":  9,
+        "distKm":  7,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Palasdhari",
+        "code":  "pdi",
+        "line":  "Central 1",
+        "timeMins":  5,
+        "distKm":  3,
+        "platforms":  "1"
+    },
+    {
+        "station":  "Kelavli",
+        "code":  "kly",
+        "line":  "Central 1",
+        "timeMins":  7,
+        "distKm":  5,
+        "platforms":  "1"
+    },
+    {
+        "station":  "Dolavli",
+        "code":  "dlv",
+        "line":  "Central 1",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "1"
+    },
+    {
+        "station":  "Lowjee",
+        "code":  "lwj",
+        "line":  "Central 1",
+        "timeMins":  4,
+        "distKm":  3,
+        "platforms":  "1"
+    },
+    {
+        "station":  "Khopoli",
+        "code":  "kp",
+        "line":  "Central 1",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "CSMT",
+        "code":  "csmt",
+        "line":  "Central 2",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Masjid",
+        "code":  "msd",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Sandhurst Road",
+        "code":  "snrd",
+        "line":  "Central 2",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Byculla",
+        "code":  "by",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Chinchpokli",
+        "code":  "chg",
+        "line":  "Central 2",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Currey Road",
+        "code":  "crd",
+        "line":  "Central 2",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Parel",
+        "code":  "pr",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Dadar",
+        "code":  "d",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "15"
+    },
+    {
+        "station":  "Matunga",
+        "code":  "mtn",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Sion",
+        "code":  "sin",
+        "line":  "Central 2",
+        "timeMins":  4,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kurla",
+        "code":  "c",
+        "line":  "Central 2",
+        "timeMins":  4,
+        "distKm":  1,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Vidhyavihar",
+        "code":  "vvh",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Ghatkopar",
+        "code":  "g",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Vikhroli",
+        "code":  "vk",
+        "line":  "Central 2",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kanjur Marg",
+        "code":  "kjmg",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Bhandup",
+        "code":  "bnd",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Nahur",
+        "code":  "nhu",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Mulund",
+        "code":  "mlnd",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Thane",
+        "code":  "tna",
+        "line":  "Central 2",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "10"
+    },
+    {
+        "station":  "Kalva",
+        "code":  "klva",
+        "line":  "Central 2",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Mumbra",
+        "code":  "mbq",
+        "line":  "Central 2",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Diva Jn",
+        "code":  "diva",
+        "line":  "Central 2",
+        "timeMins":  4,
+        "distKm":  3,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Kopar",
+        "code":  "kopr",
+        "line":  "Central 2",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Dombivli",
+        "code":  "di",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "5"
+    },
+    {
+        "station":  "Thakurli",
+        "code":  "thk",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Kalyan",
+        "code":  "kyn",
+        "line":  "Central 2",
+        "timeMins":  6,
+        "distKm":  3,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Shahad",
+        "code":  "shad",
+        "line":  "Central 2",
+        "timeMins":  5,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Ambivli",
+        "code":  "aby",
+        "line":  "Central 2",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Titwala",
+        "code":  "tla",
+        "line":  "Central 2",
+        "timeMins":  5,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Khadavli",
+        "code":  "kdv",
+        "line":  "Central 2",
+        "timeMins":  8,
+        "distKm":  7,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Vasind",
+        "code":  "vsd",
+        "line":  "Central 2",
+        "timeMins":  8,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Asangaon",
+        "code":  "aso",
+        "line":  "Central 2",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Atagaon",
+        "code":  "atg",
+        "line":  "Central 2",
+        "timeMins":  9,
+        "distKm":  9,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Thansit",
+        "code":  "ths",
+        "line":  "Central 2",
+        "timeMins":  7,
+        "distKm":  7,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Khardi",
+        "code":  "ke",
+        "line":  "Central 2",
+        "timeMins":  5,
+        "distKm":  5,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Umbermali",
+        "code":  "omb",
+        "line":  "Central 2",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Kasara",
+        "code":  "ksra",
+        "line":  "Central 2",
+        "timeMins":  12,
+        "distKm":  12,
+        "platforms":  "4"
+    },
+    {
+        "station":  "CSMT",
+        "code":  "csmt",
+        "line":  "Harbour",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Masjid",
+        "code":  "msd",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Sandhurst Road",
+        "code":  "snrd",
+        "line":  "Harbour",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Dockyarad Road",
+        "code":  "dkrd",
+        "line":  "Harbour",
+        "timeMins":  2,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Reay Road",
+        "code":  "rrd",
+        "line":  "Harbour",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Cotton Green",
+        "code":  "ctgn",
+        "line":  "Harbour",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Sewri",
+        "code":  "sve",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Vadala Road",
+        "code":  "vdlr",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "4"
+    },
+    {
+        "station":  "GTB Nagar",
+        "code":  "gtbn",
+        "line":  "Harbour",
+        "timeMins":  4,
+        "distKm":  2,
+        "platforms":  "1"
+    },
+    {
+        "station":  "Chunabhatti",
+        "code":  "chf",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Kurla",
+        "code":  "c",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Tilaknagar",
+        "code":  "tkng",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Chembur",
+        "code":  "cmbr",
+        "line":  "Harbour",
+        "timeMins":  2,
+        "distKm":  1,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Govandi",
+        "code":  "gv",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Mankhurd",
+        "code":  "mnkd",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Vashi",
+        "code":  "vsh",
+        "line":  "Harbour",
+        "timeMins":  8,
+        "distKm":  8,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Sanpada",
+        "code":  "sncr",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Juinagar",
+        "code":  "jnj",
+        "line":  "Harbour",
+        "timeMins":  5,
+        "distKm":  5,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Nerul",
+        "code":  "neu",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Seawood Darave",
+        "code":  "swdv",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Belapur CBD",
+        "code":  "bepr",
+        "line":  "Harbour",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kharghar",
+        "code":  "khag",
+        "line":  "Harbour",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Mansarovar",
+        "code":  "manr",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Khandeshwar",
+        "code":  "knds",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Panvel",
+        "code":  "pnvl",
+        "line":  "Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Thane",
+        "code":  "tna",
+        "line":  "Trans Harbour",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "10"
+    },
+    {
+        "station":  "Airoli",
+        "code":  "airl",
+        "line":  "Trans Harbour",
+        "timeMins":  8,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Rabale",
+        "code":  "rabe",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Ghansoli",
+        "code":  "gnsl",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Koparkhairane",
+        "code":  "kphn",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Turbhe",
+        "code":  "tuh",
+        "line":  "Trans Harbour",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Juinagar",
+        "code":  "jnj",
+        "line":  "Trans Harbour",
+        "timeMins":  5,
+        "distKm":  5,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Nerul",
+        "code":  "neu",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Seawood Darave",
+        "code":  "swdv",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Belapur CBD",
+        "code":  "bepr",
+        "line":  "Trans Harbour",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Kharghar",
+        "code":  "khag",
+        "line":  "Trans Harbour",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Mansarovar",
+        "code":  "manr",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Khandeshwar",
+        "code":  "knds",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Panvel",
+        "code":  "pnvl",
+        "line":  "Trans Harbour",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Nerul",
+        "code":  "neu",
+        "line":  "Uran",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "6"
+    },
+    {
+        "station":  "Seawood Darave",
+        "code":  "swdv",
+        "line":  "Uran",
+        "timeMins":  3,
+        "distKm":  3,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Belapur CBD",
+        "code":  "bepr",
+        "line":  "Uran",
+        "timeMins":  4,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Bamandongri",
+        "code":  "bmndg",
+        "line":  "Uran",
+        "timeMins":  12,
+        "distKm":  9,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Kharkopar",
+        "code":  "karp",
+        "line":  "Uran",
+        "timeMins":  4,
+        "distKm":  3,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Diva Jn",
+        "code":  "diva",
+        "line":  "Diva-Roha",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Dativali",
+        "code":  "dtvl",
+        "line":  "Diva-Roha",
+        "timeMins":  5,
+        "distKm":  2,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Nilje",
+        "code":  "niij",
+        "line":  "Diva-Roha",
+        "timeMins":  11,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Taloja Panchanand",
+        "code":  "tpnd",
+        "line":  "Diva-Roha",
+        "timeMins":  9,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Navade Road",
+        "code":  "nvrd",
+        "line":  "Diva-Roha",
+        "timeMins":  7,
+        "distKm":  4,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Kalamboli",
+        "code":  "klmg",
+        "line":  "Diva-Roha",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Panvel",
+        "code":  "pnvl",
+        "line":  "Diva-Roha",
+        "timeMins":  16,
+        "distKm":  4,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Somtane",
+        "code":  "smne",
+        "line":  "Diva-Roha",
+        "timeMins":  10,
+        "distKm":  7,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Rasayani",
+        "code":  "rsyi",
+        "line":  "Diva-Roha",
+        "timeMins":  7,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Apta",
+        "code":  "apta",
+        "line":  "Diva-Roha",
+        "timeMins":  9,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Jite",
+        "code":  "jite",
+        "line":  "Diva-Roha",
+        "timeMins":  5,
+        "distKm":  10,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Hamarapur",
+        "code":  "hpur",
+        "line":  "Diva-Roha",
+        "timeMins":  14,
+        "distKm":  5,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Pen",
+        "code":  "pen",
+        "line":  "Diva-Roha",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Kasu",
+        "code":  "kasu",
+        "line":  "Diva-Roha",
+        "timeMins":  14,
+        "distKm":  13,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Nagothane",
+        "code":  "ngtn",
+        "line":  "Diva-Roha",
+        "timeMins":  14,
+        "distKm":  14,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Nidi",
+        "code":  "nidi",
+        "line":  "Diva-Roha",
+        "timeMins":  10,
+        "distKm":  5,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Roha",
+        "code":  "roha",
+        "line":  "Diva-Roha",
+        "timeMins":  20,
+        "distKm":  10,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Dahanu Road",
+        "code":  "drd",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "5"
+    },
+    {
+        "station":  "Vangaon",
+        "code":  "vgn",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  9,
+        "distKm":  9,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Boisar",
+        "code":  "bor",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Umroli Road",
+        "code":  "uoi",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  6,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Palghar",
+        "code":  "plg",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  15,
+        "distKm":  8,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Kelva Road",
+        "code":  "klv",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  8,
+        "distKm":  6,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Saphale",
+        "code":  "sah",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  8,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Vaitarna",
+        "code":  "vtn",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  9,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Virar",
+        "code":  "vr",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  6,
+        "distKm":  4,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Nalla Sopara",
+        "code":  "nsp",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Vasai Road",
+        "code":  "bsr",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  5,
+        "distKm":  4,
+        "platforms":  "8"
+    },
+    {
+        "station":  "Juchandra Road",
+        "code":  "jcnr",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  6,
+        "distKm":  4,
+        "platforms":  ""
+    },
+    {
+        "station":  "Kaman Road",
+        "code":  "kard",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  6,
+        "distKm":  7,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Kharbao",
+        "code":  "khbv",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  7,
+        "distKm":  7,
+        "platforms":  "4"
+    },
+    {
+        "station":  "Bhiwandi Road",
+        "code":  "bird",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  10,
+        "distKm":  8,
+        "platforms":  "5"
+    },
+    {
+        "station":  "Kopar",
+        "code":  "kopr",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  12,
+        "distKm":  8,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Dativali",
+        "code":  "dtvl",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  8,
+        "distKm":  3,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Nilje",
+        "code":  "niij",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  11,
+        "distKm":  4,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Taloja Panchanand",
+        "code":  "tpnd",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  9,
+        "distKm":  6,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Navade Road",
+        "code":  "nvrd",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  7,
+        "distKm":  4,
+        "platforms":  "3"
+    },
+    {
+        "station":  "Kalamboli",
+        "code":  "klmg",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  3,
+        "distKm":  2,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Panvel",
+        "code":  "pnvl",
+        "line":  "Dahanu-Virar-Panvel",
+        "timeMins":  16,
+        "distKm":  4,
+        "platforms":  "7"
+    },
+    {
+        "station":  "Neral",
+        "code":  "nrl",
+        "line":  "Neral-Matheran",
+        "timeMins":  0,
+        "distKm":  0,
+        "platforms":  "2"
+    },
+    {
+        "station":  "Jumapatti",
+        "code":  "jtt",
+        "line":  "Neral-Matheran",
+        "timeMins":  46,
+        "distKm":  5,
+        "platforms":  ""
+    },
+    {
+        "station":  "Waterpipe",
+        "code":  "wtp",
+        "line":  "Neral-Matheran",
+        "timeMins":  46,
+        "distKm":  6,
+        "platforms":  ""
+    },
+    {
+        "station":  "Aman Lodge",
+        "code":  "amna",
+        "line":  "Neral-Matheran",
+        "timeMins":  50,
+        "distKm":  7,
+        "platforms":  ""
+    },
+    {
+        "station":  "Matheran",
+        "code":  "mae",
+        "line":  "Neral-Matheran",
+        "timeMins":  18,
+        "distKm":  2,
+        "platforms":  ""
+    }
+]
